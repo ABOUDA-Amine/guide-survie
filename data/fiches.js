@@ -95,7 +95,7 @@ const FICHES = [
 },
 
   {
-    titre: "Les absences",
+    titre: "Assiduité",
     categorie: "Discipline",
     texte: "N'oubliez pas que vous disposez d'un nombre d'absence limité pour chaque matiere, evitez donc l'absentéisme .",
     auteur: "ABOUDA Amine"
