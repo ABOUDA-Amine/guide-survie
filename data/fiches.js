@@ -172,9 +172,9 @@ const FICHES = [
   },
 
   {
-    titre: "Rakcha",
-    categorie: "Repos",
-    texte: "Il faut toujours penser à se reposer. Erte7 erte7 w taka",
+    titre: "Repos",
+    categorie: "Productivité",
+    texte: "Il faut toujours penser à se reposer",
     auteur: "Malouche Med Amine-étudiant"
   },
 
