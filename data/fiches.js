@@ -41,6 +41,13 @@ const FICHES = [
     texte: "Toujours penser à se rafraîchir à 10h.",
     auteur: "Chagour Hedi"
   },
+{
+    titre: "Faites les asso!",
+    categorie: "Vie sociale",
+    texte: "Intégrer des clubs comme le Rotaract vous donnera beaucoup d'éxpérience et de relations.",
+    auteur: "Adli"
+  },
+
 
 {
     titre: "Faire du sport",
