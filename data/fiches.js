@@ -158,6 +158,12 @@ const FICHES = [
 
   // ===== AJOUTEZ VOS FICHES CI-DESSOUS =====
   {
+    titre: "Démarches administratives : à qui s'adresser",
+    categorie: "Vie pratique",
+    texte: "Pour un certificat de scolarité, une attestation ou une justification d'absence, rendez-vous au service de la scolarité avec votre carte d'étudiant. Pensez à faire vos demandes quelques jours à l'avance, surtout en période de rentrée ou d'examens.",
+    auteur: "Mehdi Zitouna-étudiant"
+  },
+  {
     titre: "Les addicts du ping pong",
     categorie: "Pause",
     texte: "N'oubliez pas l'heure en se faisant emporter par les parties de ping pong durant les 15min de recrées, c'est vraiment addictif.",
