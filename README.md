@@ -43,7 +43,8 @@ Ajoutez votre ligne à la fin de cette liste, en respectant le format.
 
 <!-- ===== FIN DES CONTRIBUTEURS ===== -->
 ```
----
+---Merci énormément au groupe 4 de nous avoir aider à améliorer notre projet ainsi que le groupe 6 qui nous ont permis de leur apporter des modifications afin d'améliorer leur projet.
+Et surtout, merci à madame Lilia Sfaxi pour son enseignement qui nous a permis de réaliser un tel projet.
 
 ## En cas de problème
 
