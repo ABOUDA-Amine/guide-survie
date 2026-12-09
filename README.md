@@ -39,7 +39,9 @@ Ajoutez votre ligne à la fin de cette liste, en respectant le format.
 
 <!-- ===== AJOUTEZ VOTRE NOM CI-DESSOUS ===== -->
  - Amine Abouda — étudiant
-
+ - Hatem Bouslama - étudiant 
+ - Hedi Chagour — étudiant
+ - Malouche Med Amine — étudiant
 
 <!-- ===== FIN DES CONTRIBUTEURS ===== -->
 ```
