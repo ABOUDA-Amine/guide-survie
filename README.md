@@ -1,6 +1,6 @@
-# Guide de Survie — Dauphine Tunis
+# L'équipage des Dauphins — Dauphine Tunis
 
-Un petit site qui rassemble les conseils pratiques qu'on aurait aimé
+Un petit site qui rassemble les conseils pratiques, théoriques et vidéoludiques qu'on aurait bien aimé
 recevoir en arrivant sur le campus.
 
 Ce dépôt est le support du module **Git & GitHub**. Vous n'avez pas à
