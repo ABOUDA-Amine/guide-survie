@@ -27,6 +27,7 @@ Après chaque modification, enregistrez le fichier et rafraîchissez la page du 
 | `js/script.js` | Le code qui affiche les fiches à l'écran |
 | `images/` | Vos images, si vous en ajoutez |
 | `defis.md` | Les fonctionnalités bonus, pour aller plus loin |
+| `LICENSE`| Pour éviter le copyright lors de la prise du code source par une autre personne |
 
 ---
 
