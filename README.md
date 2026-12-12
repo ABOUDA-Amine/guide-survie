@@ -7,6 +7,7 @@ Ce dépôt est le support du module **Git & GitHub**. Vous n'avez pas à
 savoir développer pour y contribuer : chaque modification à faire vous
 est donnée mot pour mot dans l'énoncé du TP.
 
+**Le guide en ligne :** https://abouda-amine.github.io/guide-survie/
 ---
 
 ## Ouvrir le site
